@@ -81,6 +81,8 @@ the research behind them: `mafia/NOTES.md`.
 
 Code: MIT — see [LICENSE](LICENSE). The QR code library keeps its own MIT licence, listed above.
 
+Found a problem? [Open an issue](https://github.com/duntik/tizen_game_mafia/issues/new/choose) — please include your TV model and app version.
+
 ---
 
 ## Русский
@@ -148,3 +150,5 @@ Chromium, оба языка; один раз `npm install` в `mafia/tests`). К
 ### Лицензия
 
 Код — MIT, см. [LICENSE](LICENSE). У библиотеки QR-кодов своя лицензия MIT, она указана выше.
+
+Нашли проблему? [Откройте issue](https://github.com/duntik/tizen_game_mafia/issues/new/choose) — укажите, пожалуйста, модель телевизора и версию приложения.
