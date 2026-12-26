@@ -51,6 +51,10 @@ on the same Wi-Fi as the TV. Nothing to install: the phone page comes from the T
 internet. A phone that locks or reloads gets its role and its current move back; someone who joins mid-game watches
 and plays from the next game.
 
+**The TV's buttons on the phones:** «Play again» / «Menu» on the final screen; the first choice with a majority wins. A majority of the players (half, rounded up) decides, the TV shows how many have pressed, and the remote works as before.
+
+**The TV stays awake while you play (`.tpk`):** each answer or button press on a phone, a new player joining or a key on the remote keeps the TV's screensaver away for the next 10 minutes, and a tap on a phone also closes a screensaver that is already on. When nobody has done anything for 10 minutes, the TV's own screensaver comes as usual about 2 minutes later, so an OLED screen is protected when everyone has left. Just having the game open or phones connected does not keep the TV on.
+
 ## Languages
 
 English and Russian. The game starts in English; switch with the **Language** button on the home screen or in
@@ -80,6 +84,10 @@ the research behind them: `mafia/NOTES.md`.
 ## License
 
 Code: MIT — see [LICENSE](../LICENSE). The QR code library keeps its own MIT licence, listed above.
+
+Tested on a Samsung QE65S99HATXXU (Tizen 10). Needs Tizen 7.0 or newer.
+
+Found a problem? [Open an issue](https://github.com/duntik/tizen_game_mafia/issues/new/choose) — please include your TV model and app version.
 
 ---
 
@@ -126,6 +134,10 @@ IP компьютера, с которого ставите, перезагру�
 интернет не нужен. Если телефон заснул или страницу перезагрузили, роль и текущий ход вернутся; кто подключился
 посреди партии, смотрит и играет со следующей.
 
+**Кнопки телевизора на телефонах:** Выбор на финальном экране — «Ещё партия» или «В меню»; побеждает вариант, первым набравший большинство. Решает большинство игроков (половина, с округлением вверх), телевизор показывает, сколько уже нажали, а пульт работает как раньше.
+
+**Телевизор не засыпает, пока вы играете (`.tpk`):** каждый ответ или нажатие кнопки на телефоне, новый игрок или кнопка пульта не дают включиться заставке телевизора следующие 10 минут, а нажатие на телефоне убирает заставку, если она уже появилась. Если 10 минут никто ничего не делает, заставка телевизора включается как обычно, примерно через 2 минуты, — так OLED-экран защищён, когда все разошлись. Просто открытая игра или подключённые телефоны телевизор не держат.
+
 ### Языки
 
 Английский и русский. При первом запуске — английский; кнопка **Язык** на главном экране или в настройках
@@ -148,3 +160,7 @@ Chromium, оба языка; один раз `npm install` в `mafia/tests`). К
 ### Лицензия
 
 Код — MIT, см. [LICENSE](../LICENSE). У библиотеки QR-кодов своя лицензия MIT, она указана выше.
+
+Проверено на Samsung QE65S99HATXXU (Tizen 10). Нужен Tizen 7.0 или новее.
+
+Нашли проблему? [Откройте issue](https://github.com/duntik/tizen_game_mafia/issues/new/choose) — укажите, пожалуйста, модель телевизора и версию приложения.
